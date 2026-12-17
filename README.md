@@ -97,5 +97,5 @@ something worth chasing, without touching your registry.
 
 MIT — free to use, copy, and share. See [`LICENSE`](LICENSE).
 
-Maintained by **deskworkslabs**. More at
+Maintained by **shoebhakim-labs**. More at
 [shoebhakim.com](https://shoebhakim.com).
